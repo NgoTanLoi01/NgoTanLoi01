@@ -1,125 +1,149 @@
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:172554,100:7C3AED&height=240&section=header&text=NGO%20TAN%20LOI&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPER%20%2F%20EDUCATOR%20%2F%20AI%20EXPLORER&descAlignY=59&descSize=15" alt="Ngo Tan Loi" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+software+with+purpose.;Turning+knowledge+into+real-world+impact.;Exploring+the+intersection+of+AI+and+education." alt="Building software with purpose" />
 
-# Hi there, I'm Ngô Tấn Lợi 👋
+  <br/>
+  <a href="https://ngotanloi01.github.io/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:ngotanloi2424@gmail.com"><img src="https://img.shields.io/badge/LET'S_CONNECT-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/NgoTanLoi01?tab=followers"><img src="https://img.shields.io/github/followers/NgoTanLoi01?style=for-the-badge&logo=github&label=FOLLOW&color=172554" alt="Followers" /></a>
 
-### Software Developer · IT Educator · Technology Enthusiast
-
-<p>
-  I enjoy building practical web applications, exploring new technologies
-  and sharing programming knowledge with others.
-</p>
-
-<p>
-  <a href="mailto:ngotanloi2424@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://ngotanloi01.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/NgoTanLoi01">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
+  <br/><br/>
+  <b>I build software. I share knowledge. I explore what technology can become.</b>
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 01 / Behind the code
 
-- 💻 Developing web applications with **Laravel, JavaScript and React**
-- 🎓 Teaching and sharing knowledge about **Information Technology**
-- 🚀 Interested in **AI, web development and educational technology**
-- 🧠 Always learning, experimenting and improving
-- 🎯 Focused on building practical products that solve real-world problems
+<table>
+<tr>
+<td width="55%" valign="top">
 
----
+### Hello, I'm Lợi.
 
-## 🛠️ Technologies & Tools
+I'm a software developer and IT educator interested in creating technology that makes a meaningful difference in how people learn and work.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Laravel-282C34?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" />
-  <img src="https://img.shields.io/badge/JavaScript-282C34?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-282C34?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Bootstrap-282C34?style=for-the-badge&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/MySQL-282C34?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
-</p>
+My interests connect three worlds: **software engineering**, **education**, and **artificial intelligence**.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-282C34?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-282C34?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Postman-282C34?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman" />
-  <img src="https://img.shields.io/badge/Docker-282C34?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/VS%20Code-282C34?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="Visual Studio Code" />
-</p>
+I care about building products that go beyond the demo — products that people can actually use.
 
----
+</td>
+<td width="45%" valign="top">
 
-## 🚀 Featured Projects
+```javascript
+const loi = {
+  name: "Ngô Tấn Lợi",
+  roles: [
+    "Software Developer",
+    "IT Educator"
+  ],
+  focus: [
+    "Web Engineering",
+    "EdTech",
+    "Applied AI"
+  ],
+  mindset: "Learn. Build. Share.",
+  mission: "Make technology useful."
+};
+```
+
+</td>
+</tr>
+</table>
+
+## 02 / Beyond the repository
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="33%"><h2>~300</h2><b>Approx. LMS users</b><br/><sub>Real-world adoption</sub></td>
+<td align="center" width="33%"><h2>01</h2><b>Production LMS</b><br/><sub>Software in practice</sub></td>
+<td align="center" width="33%"><h2>03</h2><b>Core interests</b><br/><sub>Web · Education · AI</sub></td>
+</tr>
+</table>
+</div>
+
+## 03 / Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🎓 SmartLMS
 
-A learning management system designed to support teaching, course management, assignments, attendance, examinations and student assessment.
+`EDTECH` · `PRODUCTION`
 
-**Main technologies:** Laravel, MySQL, Bootstrap, JavaScript and Docker.
+**Making digital learning more practical.**
 
-### 😴 Driver Drowsiness Detection
+A learning management system supporting real teaching and learning workflows, with approximately 300 users.
 
-A research project for detecting driver drowsiness using eye-movement features and temporal deep-learning models.
+- Course and student management
+- Assignments and attendance
+- Examinations and assessment
+- Teaching and learning workflows
 
-**Research areas:** Computer Vision, Deep Learning, Eye Tracking and Time-Series Analysis.
+<img src="https://skillicons.dev/icons?i=laravel,mysql,js,bootstrap,docker" alt="SmartLMS stack" />
 
----
+</td>
+<td width="50%" valign="top">
 
-## 🔥 GitHub Statistics
+### 👁️ Driver Drowsiness Detection
 
-<p align="center">
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=NgoTanLoi01&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
-    alt="Most Used Languages"
-  />
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api?username=NgoTanLoi01&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub Statistics"
-  />
-</p>
+`APPLIED AI` · `RESEARCH`
 
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=NgoTanLoi01&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
+**Exploring AI for safer journeys.**
 
----
+Research into driver drowsiness detection through eye-movement features and temporal deep-learning models.
 
-## 📫 Let's Connect
+- Computer vision
+- Eye-movement analysis
+- Temporal deep learning
+- Time-series analysis
 
-<p align="center">
-  <strong>Email:</strong>
-  <a href="mailto:ngotanloi2424@gmail.com">
-    ngotanloi2424@gmail.com
+<img src="https://img.shields.io/badge/Computer_Vision-172554?style=flat-square" alt="Computer vision" /> <img src="https://img.shields.io/badge/Deep_Learning-7C3AED?style=flat-square" alt="Deep learning" />
+
+</td>
+</tr>
+</table>
+
+## 04 / My engineering toolkit
+
+<table>
+<tr><td><b>Backend & Data</b></td><td><img src="https://skillicons.dev/icons?i=php,laravel,mysql" alt="PHP Laravel MySQL" /></td></tr>
+<tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" alt="Frontend technologies" /></td></tr>
+<tr><td><b>Development & Delivery</b></td><td><img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" alt="Development tools" /></td></tr>
+<tr><td><b>Research interests</b></td><td>Computer Vision · Deep Learning · Educational AI</td></tr>
+</table>
+
+## 05 / The developer journey
+
+<div align="center">
+  <a href="https://github.com/NgoTanLoi01">
+    <img width="49%" src="./assets/github-stats.svg" alt="GitHub activity and public repository statistics" />
   </a>
-</p>
-
-<p align="center">
-  <strong>Portfolio:</strong>
-  <a href="https://ngotanloi01.github.io/">
-    ngotanloi01.github.io
+  <a href="https://github.com/NgoTanLoi01?tab=repositories">
+    <img width="49%" src="./assets/top-languages.svg" alt="Primary languages of original public repositories" />
   </a>
-</p>
+  <img width="100%" src="./assets/contribution-graph.svg" alt="GitHub contribution calendar for the past year" />
+  <img width="100%" src="./assets/snake.svg" alt="Animated contribution snake" />
+  <sub>Powered by GitHub Actions · Automatically refreshed daily · <a href="https://github.com/NgoTanLoi01/NgoTanLoi01/actions/workflows/profile-stats.yml">Update status</a></sub>
+</div>
 
----
+## 06 / What drives me
+
+> **Code is a tool. Knowledge is a multiplier. Impact is the goal.**
+
+I believe the best way to grow as a developer is to keep learning, build things that matter, and share what I discover along the way.
 
 <div align="center">
 
-### “Keep learning, keep building and turn ideas into meaningful products.”
+`LEARN` ──── `BUILD` ──── `SHARE` ──── `REPEAT`
 
-<img
-  src="https://komarev.com/ghpvc/?username=NgoTanLoi01&label=Profile%20Views&color=blueviolet&style=flat-square"
-  alt="Profile Views"
-/>
+### Have an idea worth building?
 
+[Portfolio](https://ngotanloi01.github.io/) · [Email](mailto:ngotanloi2424@gmail.com) · [GitHub](https://github.com/NgoTanLoi01)
+
+<img src="https://komarev.com/ghpvc/?username=NgoTanLoi01&label=PROFILE+VISITS&color=7C3AED&style=flat-square" alt="Profile visits" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:172554,100:7C3AED&height=100&section=footer" alt="Footer" />
 </div>
