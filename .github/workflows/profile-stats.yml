@@ -1,0 +1,53 @@
+
+name: Refresh profile statistics
+
+on:
+  schedule:
+    - cron: '17 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout default branch
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Generate all SVGs from GitHub data
+        env:
+          PROFILE_LOGIN: NgoTanLoi01
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: python3 scripts/generate_profile.py
+
+      - name: Validate generated SVGs
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Commit and publish assets
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -- assets/github-stats.svg assets/top-languages.svg assets/contribution-graph.svg assets/snake.svg
+
+          if git diff --cached --quiet; then
+            echo "No SVG changes."
+            exit 0
+          fi
+
+          git commit -m "chore(profile): refresh GitHub activity SVGs"
+          git push origin HEAD
